@@ -6,14 +6,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sathvikakrishna/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sathvikakrishna/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0189-rotate-array](https://github.com/sathvikakrishna/LeetCode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/sathvikakrishna/LeetCode/tree/master/0283-move-zeroes) |
 ## Two Pointers
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sathvikakrishna/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0189-rotate-array](https://github.com/sathvikakrishna/LeetCode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/sathvikakrishna/LeetCode/tree/master/0283-move-zeroes) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sathvikakrishna/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Math
+|  |
+| ------- |
+| [0189-rotate-array](https://github.com/sathvikakrishna/LeetCode/tree/master/0189-rotate-array) |
 <!---LeetCode Topics End-->
