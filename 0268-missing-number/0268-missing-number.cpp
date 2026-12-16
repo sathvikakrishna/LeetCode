@@ -2,11 +2,12 @@ class Solution {
 public:
     int missingNumber(vector<int>& nums) {
         int n = nums.size();
-        long long exsum = 1LL * ( n * (n + 1) ) / 2;
-        long long sum = 0;
+        int xor1 = 0, xor2 = 0;
         for (int i = 0; i < n; i++) {
-            sum += nums[i];
+            xor1 ^= i;
+            xor2 ^= nums[i];
         }
-        return exsum - sum;
+        xor1 ^= n;
+        return xor1 ^ xor2;
     }
 };
